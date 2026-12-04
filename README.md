@@ -49,7 +49,7 @@ image build.
 
 - `charly.yml` — the `check-stack-layer:` candy entity: distro packages, the two
   `service:` entries, the `port:` declaration, and the `plan:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
