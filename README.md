@@ -24,7 +24,7 @@ targets.
 |---|---|
 | Layer / candy | `check-stack-layer` |
 | Packages (fedora) | `iproute`, `ncat`, `coreutils`, `supervisor` |
-| Port | `18794` (inherited by composing boxes and auto-published on a free host port) |
+| Port | `18794` (a provided endpoint; a deployment that composes this candy publishes it) |
 | Services | `check-listener` (`nc -lk 18794`), `check-sleep` (`sleep infinity`) |
 | Marker | `/etc/check-stack-marker` |
 
@@ -48,7 +48,7 @@ image build.
 ## Layout
 
 - `charly.yml` — the `check-stack-layer:` candy entity: distro packages, the two
-  `service:` entries, the `port:` declaration, and the `plan:` steps.
+  `service:` entries, the `provide.endpoint` declaration, and the `plan:` steps.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 

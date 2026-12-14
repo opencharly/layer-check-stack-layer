@@ -3,7 +3,7 @@
 Standalone candy repo for the `check-stack-layer` layer — the second (and final)
 layer of the `check-pod` R10 bed, proving layer-composition order, `kind: pod`
 runtime, and deploy-target rendering. The candy lives in `charly.yml` at the
-repo root: distro packages, two supervisord `service:` entries, the `port:`
+repo root: distro packages, two supervisord `service:` entries, the `provide.endpoint`
 declaration, and the `plan:` steps. The repo declares **no `skill:` entity**; the
 owning guidance is the family skill `/charly-check:check` (the gap is tracked in
 `opencharly/opencharly#291`).
