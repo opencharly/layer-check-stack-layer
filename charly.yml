@@ -14,11 +14,10 @@ check-stack-layer:
             Installs ncat + iproute (port listener) + coreutils (sleep) + supervisor.
             Both services are custom exec entries — fedora-minimal ships no systemd
             units for nc/sleep, so the layer is supervisord-only on container targets.
-        # The check listener's container port. Boxes composing this candy inherit it
-        # (CollectBoxPorts) and auto-publish it on a free 127.0.0.1 host port — the
-        # check-pod box no longer declares `port: 18794:18794` itself.
-        port:
-            - 18794
+        # The check listener's endpoint; a deployment that composes this candy publishes it.
+        provide:
+            endpoint:
+                port-18794: {port: 18794}
         distro:
             fedora:
                 package:
